@@ -1,0 +1,13 @@
+{
+  "name": "project-pitcher-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install --prefix extension",
+    "build:webview": "npm run build:webview --prefix extension",
+    "build:extension": "npm run build --prefix extension",
+    "watch": "npm run watch --prefix extension",
+    "vscode:debug": "code --extensionDevelopmentPath=extension ."
+  }
+}
+

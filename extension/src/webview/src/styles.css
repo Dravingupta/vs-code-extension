@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-4;
+}
+
+.button-primary {
+  @apply px-4 py-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition;
+}
+
+.button-secondary {
+  @apply px-3 py-2 rounded-lg bg-slate-200 text-slate-800 hover:bg-slate-300 transition;
+}
+
+.sidebar {
+  @apply w-full lg:w-72 bg-white border border-slate-200 rounded-xl p-3 h-full;
+}
+
+.input {
+  @apply w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+
+.section-title {
+  @apply text-sm font-semibold text-slate-600 uppercase tracking-wide;
+}
+

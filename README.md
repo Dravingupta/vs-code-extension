@@ -163,3 +163,7 @@ See `demoScript.md` for a 60–90s judge walkthrough.
 - Styling missing: rerun `npm run build:webview`.
 
 
+
+thanks for reading
+
+
